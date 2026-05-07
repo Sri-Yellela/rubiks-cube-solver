@@ -8,17 +8,17 @@ A Python Rubiks Cube solver project with cube modeling, two-phase solving experi
 ## Features
 - Models Rubiks Cube state and moves
 - Includes Kociemba and two-phase solver experiments
-- Provides performance analysis scripts and generated figures
+- Provides performance-analysis scripts and generated figures
 
 ## Getting Started
 
 ### Prerequisites
-Python 3.10+; install imported packages such as numpy, matplotlib, networkx, sympy, or tkinter as needed by each script.
+Python 3.10+ and packages imported by the scripts, such as numpy and matplotlib.
 
 ### Installation
 1. Create and activate a Python virtual environment.
-1. Install packages imported by the scripts, for example `pip install numpy matplotlib networkx sympy`.
-1. Run the desired script with `python <script-name>.py`.
+1. Install packages imported by the scripts.
+1. Run the desired solver or analysis script with Python.
 
 ## Project Structure
 ```text
@@ -35,10 +35,11 @@ Python 3.10+; install imported packages such as numpy, matplotlib, networkx, sym
 - Output.png
 - performance_analysis.py
 - README.md
+- rubiks.png
 ```
 
-## Course Context
-CS5800 Algorithms.
+## Academic Context
+Developed for CS5800 Algorithms at Northeastern University.
 
 ---
 *Academic project - not intended for production use.*
