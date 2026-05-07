@@ -1,0 +1,17 @@
+﻿.env
+*.env
+secrets.*
+credentials.*
+api_keys.*
+*api_key*
+node_modules/
+.DS_Store
+Thumbs.db
+__pycache__/
+**/__pycache__/
+*.pyc
+venv/
+.idea/
+build/
+out/
+.ipynb_checkpoints/
